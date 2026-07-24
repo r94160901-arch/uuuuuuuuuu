@@ -1,0 +1,32 @@
+// Example State Structure for a Product
+class Product {
+  String id;
+  String name;
+  String hsnCode;
+  String? barcode;
+  String category;
+  double purchasePrice;
+  double sellingPrice;
+  double gstRate; // 0, 5, 12, 18, 28
+  int stockQuantity;
+  int lowStockAlert;
+  String? imageUrl;
+  DateTime createdAt;
+  DateTime updatedAt;
+}
+
+// Example State for an Invoice
+class Invoice {
+  String id;
+  String invoiceNumber;
+  DateTime date;
+  Customer customer;
+  List<InvoiceItem> items;
+  double subtotal;
+  double totalGst;
+  double discount;
+  double shippingCharges;
+  double grandTotal;
+  String paymentStatus; // 'paid', 'pending', 'partial'
+  String paymentMethod; // 'cash', 'upi', 'card', 'bank'
+}
